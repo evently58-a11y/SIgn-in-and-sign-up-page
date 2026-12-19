@@ -1,0 +1,44 @@
+# Sign Up and Sign In Page
+
+## About the Project
+
+This project is a user authentication interface developed as part of my journey in learning frontend web development and practising JavaScript.
+
+It focuses on building account registration forms and understanding how JavaScript can be used to validate user input, handle form submissions, and provide feedback to users.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Features
+
+- User registration form.
+- First name validation.
+- Email format validation.
+- Password length validation.
+- Password confirmation matching.
+- Dynamic feedback messages based on validation results.
+
+## What I Learned
+
+- Selecting and manipulating HTML elements using the DOM.
+- Handling form submissions with JavaScript event listeners.
+- Retrieving and validating user input.
+- Using conditional statements to manage multiple validation rules.
+- Working with comparison and logical operators.
+- Displaying feedback messages dynamically.
+- Understanding the importance of validating user input before processing form data.
+
+## Project Purpose
+
+This project was created to strengthen my understanding of JavaScript through practical implementation, particularly in form handling, input validation, conditional logic, and DOM manipulation.
+
+## Project Status
+
+A learning project currently under development. Additional improvements and authentication functionality may be implemented as I continue developing my JavaScript skills.
+
+## Author
+
+Frontend Development Learner
